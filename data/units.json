@@ -1,0 +1,6 @@
+[
+  { "id": "problem-solving", "name": "情報社会の問題解決", "file": "1-problem-solving.json" },
+  { "id": "design", "name": "コミュニケーションと情報デザイン", "file": "2-design.json" },
+  { "id": "programming", "name": "コンピュータとプログラミング", "file": "3-programming.json" },
+  { "id": "network-data", "name": "情報通信ネットワークとデータの活用", "file": "4-network-data.json" }
+]
